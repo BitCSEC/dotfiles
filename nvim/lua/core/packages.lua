@@ -3,6 +3,10 @@ vim.pack.add({
     "https://github.com/ellisonleao/gruvbox.nvim"
 })
 
+vim.pack.add({
+    "https://github.com/mofiqul/vscode.nvim"
+})
+
 -- Snippets
 vim.pack.add({
     "https://github.com/rafamadriz/friendly-snippets"

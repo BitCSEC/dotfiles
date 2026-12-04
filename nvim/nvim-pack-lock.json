@@ -36,6 +36,10 @@
       "rev": "cb1374f1f3f9717ea91787c54dc11031d673aea5",
       "src": "https://github.com/lervag/vimtex",
       "version": "'v2.18'"
+    },
+    "vscode.nvim": {
+      "rev": "a2aee499c7276228956eee6313b60639ea37a741",
+      "src": "https://github.com/mofiqul/vscode.nvim"
     }
   }
 }
